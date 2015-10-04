@@ -10,6 +10,7 @@ BuckWise is an android application that allows users to keep track of their inco
 - Uses Material Design elements (cards, floating action buttons, flat colors)
 - Stores data in a SQLite database
 - Built using: Android Studio, Balsamiq, Java, SQL, MPAndroidCharts API
+- Supports 19+ API (Android 4.4 +)
 
 
 

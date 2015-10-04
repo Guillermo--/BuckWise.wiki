@@ -14,8 +14,8 @@ BuckWise is an android application that allows users to keep track of their inco
 
 
 
-# Mockups
-One of the goals for this project was to start using some common design techniques, so I spent quite some time thinking and drawing out how the application would look like, as opposed to just winging it. I used Balsamiq to come up with a final mockup. Unlike most applications out there, I only had one design iteration and stuck to it through the rest of the project, making small changes as I went.
+# Wireframes
+One of the goals for this project was to start using some common design techniques, so I spent quite some time thinking and drawing out how the application would look like, as opposed to just winging it. I used Balsamiq to come up with a final wireframe. Unlike most applications out there, I only had one design iteration and stuck to it through the rest of the project, making small changes as I went.
 
 ![](https://github.com/Guillermo--/BuckWise/blob/master/documentation/Design_v1.jpg)
 

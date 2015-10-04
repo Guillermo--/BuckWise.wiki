@@ -37,7 +37,7 @@ Keeps a list of expenses for the user, keeps track of last month's and average e
 
 ![](https://github.com/Guillermo--/BuckWise/blob/master/documentation/Expenses_V1.png)
 
-https://github.com/Guillermo--/BuckWise/blob/master/documentation/Expenses_Chart_V1.png
+![](https://github.com/Guillermo--/BuckWise/blob/master/documentation/Expenses_Chart_V1.png)
 
 
 ### Budgets
@@ -50,6 +50,7 @@ Allows the user to create and track budgets for different categories. Displays a
 Provides the user with graphical metrics for income and expenses
 
 ![](https://github.com/Guillermo--/BuckWise/blob/master/documentation/Analytics_V1.png)
+
 
 ### Navigation Drawer
 This is the main way to navigate the app

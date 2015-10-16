@@ -1,3 +1,6 @@
+![](https://github.com/Guillermo--/BuckWise/blob/master/documentation/Poster.png)
+
+
 BuckWise is an android application that allows users to keep track of their incomes and expenses. It is a personal project meant to provide me with some more experience regarding Android development and Material Design principles.
 
 ## The user can...
